@@ -30,8 +30,8 @@ DARK-EYE is a real-time animated ASCII eye built with Python and Pygame. It comb
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DARK-EYE.git
-cd DARK-EYE
+git clone https://github.com/archw511/DARK-EYE-The-Eye-That-Watches-You.git
+cd DARK-EYE-The-Eye-That-Watches-You
 ```
 
 Install dependencies:
@@ -43,7 +43,7 @@ pip install pygame numpy
 Run the project:
 
 ```bash
-python ascii_goz-v6.py
+python darkeyev1.py
 ```
 
 ## Controls
@@ -71,6 +71,10 @@ python ascii_goz-v6.py
 **Language:** Python  
 **Graphics:** Pygame + NumPy
 
+## License
+
+MIT License
+
 ## Contact
 
-For questions or suggestions, feel free to reach out.
+For questions or suggestions, feel free to contact me through GitHub.
