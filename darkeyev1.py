@@ -668,7 +668,7 @@ while running:
 
     if show_hud:
         info = (
-            f"FPS:{clock.get_fps():5.1f} | v6 SURVEILLANCE | PUPIL:{pupil_scale:.2f} | "
+            f"FPS:{clock.get_fps():5.1f} | v1 SURVEILLANCE | PUPIL:{pupil_scale:.2f} | "
             f"[R] Cornea:{'ON' if reflection_on else 'OFF'} [G] Saccade:{'ON' if saccades_on else 'OFF'} "
             f"[N] Noise:{'ON' if noise_on else 'OFF'} [B] Glow [Q] Squint [H] HUD"
         )
