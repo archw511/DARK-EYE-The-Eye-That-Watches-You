@@ -10,7 +10,7 @@ except ImportError:
     HAS_NUMPY = False
 
 # ==============================================================================
-# KARANLIK SURVEILLANCE STİLİ TAM EKRAN ASCII GÖZ - v6 (B&W, pygame-ce)
+# KARANLIK SURVEILLANCE STİLİ TAM EKRAN ASCII GÖZ - v1 (B&W, pygame-ce)
 # Yenilikler (v6):
 #   1. 3B kubbeli gerçekçi kornea yansıması (kavisli pencere catchlight + ıslak menisküs)
 #   2. Çok harmonikli organik göz bebeği (sfinkter kası) deformasyonu & asimetrik kasılma
